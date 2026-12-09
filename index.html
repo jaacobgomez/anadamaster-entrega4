@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<!-- v2 (9-12-2026): alineada con Memoria_AnadaMaster (Eduardo, 8-12). Fuente y logos desde la carpeta de la E3. -->
+<!-- v3 (9-12-2026, cuatro ponentes): alineada con Memoria_AnadaMaster (Eduardo, 8-12). Fuente y logos desde la carpeta de la E3. -->
 <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
 <title>AñadaMaster · Entrega final</title>
 <meta name="description" content="Cauce Software · AñadaMaster · Entrega final de Ingeniería del Software (U-tad): correcciones, entorno y piloto, historias de CoreBodega, User Story Mapping, valoración del PUD y metodología ágil.">
@@ -64,6 +64,8 @@ h1 .c{color:var(--teal)}
 .who{position:absolute;right:72px;top:46px;z-index:5;font-size:22px;font-weight:600;padding:9px 22px 9px 16px;border-radius:999px;background:#fff;border:1.5px solid #D5DADE;display:flex;align-items:center;gap:10px;box-shadow:0 6px 18px rgba(20,40,60,.06)}
 .who i{display:block;width:12px;height:12px;border-radius:50%;background:var(--navy)}
 .who.j i{background:var(--vino)}
+.who.jv i{background:#A86A00}
+.who.pa i{background:var(--teal)}
 .navy{background:var(--navy);color:#fff}
 .navy b{color:var(--tealhi)}
 .mem{font-size:24px;font-weight:600;padding:10px 24px;border-radius:999px;border:1.5px solid #CDD2D6;margin-right:12px}
@@ -250,7 +252,7 @@ body.print{overflow:visible;height:auto}
     <div class="card p rv" data-on="4"><div class="pc num">20<small>%</small></div><h3>Informe ágil y acta</h3><p>Qué habría cambiado con Scrum y cómo lo aplicaríamos.</p></div>
   </div>
   <div class="stack rv" data-on="4"><div style="flex:30;background:var(--navy)">Previas 30 %</div><div style="flex:30;background:var(--vino)">Historias 30 %</div><div style="flex:10;background:var(--teal)">USM 10 %</div><div style="flex:10;background:#4D8F9C">PUD 10 %</div><div style="flex:20;background:var(--amb)">Ágil 20 %</div></div>
-  <p class="lead rv" data-on="4"><b>Eduardo:</b> correcciones, entorno y trazabilidad · <b>Jacob:</b> historias, sprints y lo aprendido</p>
+  <p class="lead rv" data-on="4"><b>Eduardo:</b> correcciones · <b>Javier:</b> entorno, piloto y trazabilidad · <b>Paula:</b> historias y sprints · <b>Jacob:</b> lo aprendido y Scrum</p>
   <aside class="notes"><b>Eduardo · 45 s.</b> La entrega tiene cinco piezas. Las que más pesan, con un treinta por ciento cada una, son las entregas anteriores corregidas y las historias de usuario de CoreBodega, cada una con sus criterios de aceptación. El User Story Mapping de los dos primeros sprints vale un diez. Y hay dos piezas de reflexión: el acta sobre el Proceso Unificado, un diez, y el informe de qué habría cambiado con una metodología ágil, con su acta, un veinte. Yo os cuento las correcciones, el entorno y la trazabilidad; Jacob, las historias, los sprints y lo que hemos aprendido.</aside>
 </section>
 
@@ -267,11 +269,11 @@ body.print{overflow:visible;height:auto}
     <div class="card r rv" data-on="2"><div class="a">Cambios por etapa<i>E3</i></div><div class="b">Registro de cambios en Inicio, Elaboración, Construcción y Transición</div><div class="d">§4.4 · Registro por etapas</div></div>
   </div>
   <div class="card foot navy rv" data-on="3"><b>Mismos identificadores en todo</b> (RF, casos de uso, HU y DP): ninguna entrega contradice a otra.</div>
-  <aside class="notes"><b>Eduardo · 60 s.</b> Empezamos por lo que nos pidió el profesor. En la primera y en la tercera entrega la memoria resultaba pesada de leer. Ahora empieza con un índice, un resumen del proyecto y una tabla con lo que hemos corregido de cada entrega y dónde comprobarlo. También nos pidió aclarar la relación entre requisitos y casos de uso: lo explicamos en una frase y lo demostramos con una matriz. Y cada iteración tiene ahora un objetivo, un criterio de terminado y la evidencia que lo respalda.<br><br>Además hemos añadido lo que faltaba: el entorno, con los incrementos versionados y las pruebas que se pueden repetir, y la comparación de dos despliegues; quién mantiene cada artefacto en cada etapa y cómo tramitamos un cambio del cliente; y un registro de los cambios en las cuatro fases.<br><br>Por último, hemos usado los mismos identificadores en todo el trabajo, de requisitos, casos de uso, historias y decisiones pendientes, para que ninguna entrega contradiga a otra.</aside>
+  <aside class="notes"><b>Eduardo · 60 s.</b> Empezamos por lo que nos pidió el profesor. En la primera y en la tercera entrega la memoria resultaba pesada de leer. Ahora empieza con un índice, un resumen del proyecto y una tabla con lo que hemos corregido de cada entrega y dónde comprobarlo. También nos pidió aclarar la relación entre requisitos y casos de uso: lo explicamos en una frase y lo demostramos con una matriz. Y cada iteración tiene ahora un objetivo, un criterio de terminado y la evidencia que lo respalda.<br><br>Además hemos añadido lo que faltaba: el entorno, con los incrementos versionados y las pruebas que se pueden repetir, y la comparación de dos despliegues; quién mantiene cada artefacto en cada etapa y cómo tramitamos un cambio del cliente; y un registro de los cambios en las cuatro fases.<br><br>Por último, hemos usado los mismos identificadores en todo el trabajo, de requisitos, casos de uso, historias y decisiones pendientes, para que ninguna entrega contradiga a otra. Javier os cuenta ahora el entorno y el piloto.</aside>
 </section>
 
 <section class="sc" id="s4" data-steps="3" data-t="55" data-title="Despliegue y piloto">
-  <div class="who"><i></i>Eduardo</div>
+  <div class="who jv"><i></i>Javier</div>
   <div class="hd"><div class="eyebrow">Entorno, despliegue y piloto</div><h1>Dónde correría <span class="c">y qué demostró</span></h1></div>
   <div class="two">
     <div class="card bx rv" data-on="1">
@@ -292,11 +294,11 @@ body.print{overflow:visible;height:auto}
     </div>
   </div>
   <div class="card foot navy rv" data-on="3"><b>Datos ficticios y estimaciones del equipo:</b> la puesta en servicio sigue condicionada a validarlo en la bodega.</div>
-  <aside class="notes"><b>Eduardo · 55 s.</b> El profesor también nos pidió el entorno y el despliegue. Comparamos dos formas de mantener la bodega operativa durante tres años, sin IVA: dos servidores en la propia bodega, unos treinta y nueve mil doscientos euros, o dos zonas en una nube europea, unos treinta mil cuatrocientos. La nube ahorra ocho mil ochocientos euros, un veintidós y medio por ciento. La proponemos solo si el ensayo en la bodega demuestra la conexión de respaldo, una respuesta aceptable en vendimia y que un pedido se recupera sin movimientos duplicados.<br><br>Y el piloto: el núcleo en Python y SQLite supera treinta y cuatro pruebas. Si dos empleados piden setenta y cincuenta botellas cuando quedan cien, solo se acepta una operación. Y si cambiamos un pedido de setenta a sesenta y nueve y el envío se repite, queda un único ajuste. Falta la integración, el acceso autenticado y la prueba con usuarios reales.</aside>
+  <aside class="notes"><b>Javier · 55 s.</b> El profesor también nos pidió el entorno y el despliegue. Comparamos dos formas de mantener la bodega operativa durante tres años, sin IVA: dos servidores en la propia bodega, unos treinta y nueve mil doscientos euros, o dos zonas en una nube europea, unos treinta mil cuatrocientos. La nube ahorra ocho mil ochocientos euros, un veintidós y medio por ciento. La proponemos solo si el ensayo en la bodega demuestra la conexión de respaldo, una respuesta aceptable en vendimia y que un pedido se recupera sin movimientos duplicados.<br><br>Y el piloto: el núcleo en Python y SQLite supera treinta y cuatro pruebas. Si dos empleados piden setenta y cincuenta botellas cuando quedan cien, solo se acepta una operación. Y si cambiamos un pedido de setenta a sesenta y nueve y el envío se repite, queda un único ajuste. Falta la integración, el acceso autenticado y la prueba con usuarios reales.</aside>
 </section>
 
 <section class="sc" id="s5" data-steps="4" data-t="55" data-title="De requisito a historia">
-  <div class="who"><i></i>Eduardo</div>
+  <div class="who jv"><i></i>Javier</div>
   <div class="hd"><div class="eyebrow">Trazabilidad en CoreBodega</div><h1>De requisito <span class="c">a historia</span></h1></div>
   <div class="tr">
     <div class="rw h rv" data-on="1"><div></div><div><div class="k">Requisito</div><p>Qué capacidad necesita la bodega</p></div><div></div><div><div class="k">Caso de uso</div><p>Quién inicia, qué valida, cómo termina</p></div><div></div><div><div class="k">Historia</div><p>Una parte demostrable, con su aceptación</p></div></div>
@@ -305,11 +307,11 @@ body.print{overflow:visible;height:auto}
     <div class="rw rv" data-on="3"><div class="lab"><small>E07</small>Gestión del personal</div><div class="card bx"><span class="id">RF-10</span></div><div class="ar">→</div><div class="card bx"><span class="id">B04</span></div><div class="ar">→</div><div class="card bx"><span class="id hu">HU-08</span><span class="id hu">HU-09</span></div></div>
   </div>
   <div class="card foot navy rv" data-on="4"><b>Si cambia una regla,</b> sabemos qué caso de uso, qué historia y qué prueba hay que revisar.</div>
-  <aside class="notes"><b>Eduardo · 55 s.</b> Así se ve la trazabilidad en CoreBodega. Un requisito indica qué capacidad necesita la bodega. El caso de uso concreta quién inicia la operación, qué valida el sistema y cómo termina. Y la historia acota una parte demostrable, con sus criterios de aceptación.<br><br>La recepción de uva parte de tres requisitos, se concreta en cuatro casos de uso y termina en cuatro historias. Producción e inventario: dos requisitos, tres casos de uso y tres historias. Y la gestión del personal: un requisito, un caso de uso y dos historias, alta y baja.<br><br>Si mañana la bodega decide, por ejemplo, qué pasa con una carga de calidad dos, sabemos qué caso de uso, qué historia y qué prueba hay que revisar. Jacob os enseña ahora esas historias.</aside>
+  <aside class="notes"><b>Javier · 55 s.</b> Así se ve la trazabilidad en CoreBodega. Un requisito indica qué capacidad necesita la bodega. El caso de uso concreta quién inicia la operación, qué valida el sistema y cómo termina. Y la historia acota una parte demostrable, con sus criterios de aceptación.<br><br>La recepción de uva parte de tres requisitos, se concreta en cuatro casos de uso y termina en cuatro historias. Producción e inventario: dos requisitos, tres casos de uso y tres historias. Y la gestión del personal: un requisito, un caso de uso y dos historias, alta y baja.<br><br>Si mañana la bodega decide, por ejemplo, qué pasa con una carga de calidad dos, sabemos qué caso de uso, qué historia y qué prueba hay que revisar. Paula os enseña ahora esas historias.</aside>
 </section>
 
 <section class="sc" id="s6" data-steps="4" data-t="65" data-title="CoreBodega en nueve historias">
-  <div class="who j"><i></i>Jacob</div>
+  <div class="who pa"><i></i>Paula</div>
   <div class="hd"><div class="eyebrow">Historias de usuario · 30 %</div><h1>CoreBodega <span class="c">en nueve historias</span></h1></div>
   <div class="eps">
     <div class="card e rv" data-on="1"><div class="top"><h3><b>E05</b>Recepción y evaluación</h3><span class="sum">4 historias · 15 pts</span></div><div class="hus"><span class="hu"><b>HU-01</b>Evaluar desde el móvil<i>5</i></span><span class="hu"><b>HU-02</b>Registrar la entrada<i>3</i></span><span class="hu"><b>HU-03</b>Conservar el detalle<i>2</i></span><span class="hu"><b>HU-04</b>Devolver una carga<i>5</i></span></div></div>
@@ -325,11 +327,11 @@ body.print{overflow:visible;height:auto}
     <div class="c"><b>Criterio 3</b><br><b>Dado</b> ese consumo ya registrado, <b>cuando</b> repito la confirmación, <b>entonces</b> se recupera el movimiento original y siguen 750 kg.</div>
     <span class="tag ok">Repetir no descuenta dos veces</span>
   </div>
-  <aside class="notes"><b>Jacob · 65 s.</b> CoreBodega son tres épicas y nueve historias. La recepción de uva tiene cuatro: evaluar la carga desde el móvil, registrar la entrada admitida, conservar el detalle y devolver una carga. Producción e inventario tiene tres: consumo de uva, producción de vino y consulta de saldos y movimientos. Y personal, dos: alta y modificación, y baja. En total, veintinueve puntos, estimaciones relativas con la historia del detalle como referencia de dos.<br><br>Cada historia tiene al menos dos criterios de aceptación. Por ejemplo, la de consumo de uva. Con mil kilos disponibles, si confirmo un consumo de doscientos cincuenta, quedan setecientos cincuenta y un movimiento fechado con su responsable. Si pido mil cien, el sistema me indica los cien que faltan y el saldo no cambia. Y si repito la misma confirmación, recupera el movimiento original: no descuenta dos veces. Ese criterio lo repetimos en la entrada, el consumo y la producción.</aside>
+  <aside class="notes"><b>Paula · 65 s.</b> CoreBodega son tres épicas y nueve historias. La recepción de uva tiene cuatro: evaluar la carga desde el móvil, registrar la entrada admitida, conservar el detalle y devolver una carga. Producción e inventario tiene tres: consumo de uva, producción de vino y consulta de saldos y movimientos. Y personal, dos: alta y modificación, y baja. En total, veintinueve puntos, estimaciones relativas con la historia del detalle como referencia de dos.<br><br>Cada historia tiene al menos dos criterios de aceptación. Por ejemplo, la de consumo de uva. Con mil kilos disponibles, si confirmo un consumo de doscientos cincuenta, quedan setecientos cincuenta y un movimiento fechado con su responsable. Si pido mil cien, el sistema me indica los cien que faltan y el saldo no cambia. Y si repito la misma confirmación, recupera el movimiento original: no descuenta dos veces. Ese criterio lo repetimos en la entrada, el consumo y la producción.</aside>
 </section>
 
 <section class="sc" id="s7" data-steps="3" data-t="50" data-title="User Story Mapping: dos sprints">
-  <div class="who j"><i></i>Jacob</div>
+  <div class="who pa"><i></i>Paula</div>
   <div class="hd"><div class="eyebrow">User Story Mapping · 10 %</div><h1>Dos sprints, <span class="c">un recorrido completo</span></h1></div>
   <div class="map">
     <div class="bk rv" data-on="1">Recorrido</div>
@@ -354,7 +356,7 @@ body.print{overflow:visible;height:auto}
     <div class="cell s2 rv" data-on="3"><div class="sn"><b>HU-04</b>Devolver una carga</div><div class="sn"><b>HU-09</b>Baja de un empleado</div></div>
   </div>
   <div class="card foot navy rv" data-on="3"><b>Sprint 1:</b> una carga admitida tiene origen, saldo y responsable. <b>Sprint 2:</b> la bodega puede explicar sus existencias.</div>
-  <aside class="notes"><b>Jacob · 50 s.</b> Para ordenar las historias usamos un User Story Mapping. Arriba está el recorrido de la bodega, de izquierda a derecha: identificar al personal, recibir la uva, registrar la elaboración, justificar las existencias y corregir o tramitar bajas.<br><br>El primer sprint, de recepción, deja algo que la bodega puede probar: una persona dada de alta evalúa una carga y se confirma una entrada de mil kilos con su detalle. Un rechazo deja el saldo intacto y repetir la confirmación no duplica el movimiento. Son trece puntos.<br><br>El segundo, de producción y control, parte de esos mil kilos: se consumen doscientos cincuenta, se justifican los setecientos cincuenta restantes y se registran botellas. Y añade lo que corrige: devolver una carga, con otra entrada preparada sin consumo ni detalle, y dar de baja a un empleado. Llevar la producción al segundo sprint nos deja revisar antes con recepción la regla de admisión, antes de que otros procesos dependan del saldo. Son dieciséis puntos.</aside>
+  <aside class="notes"><b>Paula · 50 s.</b> Para ordenar las historias usamos un User Story Mapping. Arriba está el recorrido de la bodega, de izquierda a derecha: identificar al personal, recibir la uva, registrar la elaboración, justificar las existencias y corregir o tramitar bajas.<br><br>El primer sprint, de recepción, deja algo que la bodega puede probar: una persona dada de alta evalúa una carga y se confirma una entrada de mil kilos con su detalle. Un rechazo deja el saldo intacto y repetir la confirmación no duplica el movimiento. Son trece puntos.<br><br>El segundo, de producción y control, parte de esos mil kilos: se consumen doscientos cincuenta, se justifican los setecientos cincuenta restantes y se registran botellas. Y añade lo que corrige: devolver una carga, con otra entrada preparada sin consumo ni detalle, y dar de baja a un empleado. Llevar la producción al segundo sprint nos deja revisar antes con recepción la regla de admisión, antes de que otros procesos dependan del saldo. Son dieciséis puntos. Jacob os cuenta ahora lo que hemos aprendido.</aside>
 </section>
 
 <section class="sc" id="s8" data-steps="2" data-t="55" data-title="Acta del PUD">
